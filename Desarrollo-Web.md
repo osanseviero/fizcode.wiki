@@ -41,6 +41,7 @@
 
 
 ** El siguiente paso **
+
 1. Herramientas para la diversión al hacer web!
 2. Repasando algunas prácticas al desarrollar web.
 3. Introducción breve al backend.

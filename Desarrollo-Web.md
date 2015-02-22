@@ -6,17 +6,18 @@
 2. Introducción.
 3. Descarga e instalación de un editor de texto.
 4. ¿Qué es frontend y backend?
-5. ¿Para qué sirve cada lenguaje (html, css, javascript)?
+5. Para qué sirve cada lenguaje (html, css, javascript)?
+
 
 **Introducción a HTML**
 
 1. Crear y abrir archivo de html
 2. Mi primera página de html (DOCTYPE, utf, head, title, body, nav, footer)
 3. Mi mundo de divs (div, paragraph, editar texto)
-4. Links e imágenes en html
-5. El poder de las listas
+4. Links e imágenes en html.
+5. El poder de las listas.
 6. El mundo cuadrado de las tablas.
-7. Formularios en HTML
+7. Formularios en HTML.
 
 ** Estilo en CSS**
 
@@ -37,6 +38,7 @@
 1. Comprendiendo el syntax de Javascript
 2. Usando Javascript para hacer la página más interactiva
 3. DOM!
+
 
 ** El siguiente paso **
 1. Herramientas para la diversión al hacer web!
